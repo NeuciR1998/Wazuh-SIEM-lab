@@ -64,4 +64,9 @@ This project helped me understand how SOC analysts monitor systems, detect suspi
               This image shows security events collected by Wazuh. The system analyzes logs and classifies events based on rules and severity levels.
 
 
+*Security Event Analysis in Wazuh*
+
+<img width="1872" height="854" alt="image" src="https://github.com/user-attachments/assets/ca4eb247-dce4-41b2-9931-525b853f5434" />
+
+              Analyzing authentication logs in Wazuh to understand failed login attempts and system behavior
 
